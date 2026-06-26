@@ -1,0 +1,32 @@
+[
+  {
+    "id": "admin-1",
+    "name": "System Admin",
+    "email": "admin@life.com",
+    "password": "$2a$10$t3E6z0UCzRkcFiYAxkSfBeD4j70rCwGumzwOhlVS7OpBXlBiTiYDC",
+    "role": "admin",
+    "bloodGroup": "O+",
+    "phone": "9876543210",
+    "createdAt": "2026-05-13T10:00:00.000Z"
+  },
+  {
+    "id": "donor-1",
+    "name": "Jane Doe",
+    "email": "jane@example.com",
+    "password": "$2a$10$t3E6z0UCzRkcFiYAxkSfBeD4j70rCwGumzwOhlVS7OpBXlBiTiYDC",
+    "role": "donor",
+    "bloodGroup": "A+",
+    "phone": "9876543211",
+    "createdAt": "2026-05-13T10:05:00.000Z"
+  },
+  {
+    "id": "d88ff40c-c384-4c5e-bc44-f5bf8102c077",
+    "name": "Srini",
+    "email": "srinnivassh@gmail.com",
+    "password": "$2a$10$.HSXLIw1l2E.Iv2k8UriQuAaUwAVR4L0w.85OvglnKkno7jcYKR1m",
+    "role": "donor",
+    "bloodGroup": "B+",
+    "phone": "9443932288",
+    "createdAt": "2026-05-13T04:59:35.774Z"
+  }
+]

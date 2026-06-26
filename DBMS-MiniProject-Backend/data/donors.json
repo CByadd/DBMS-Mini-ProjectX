@@ -1,0 +1,26 @@
+[
+  {
+    "id": "donor-rec-1",
+    "userId": "donor-1",
+    "name": "Jane Doe",
+    "bloodGroup": "A+",
+    "lastDonation": "2026-04-10T10:00:00.000Z",
+    "status": "eligible"
+  },
+  {
+    "id": "donor-rec-2",
+    "userId": "donor-2",
+    "name": "John Smith",
+    "bloodGroup": "O+",
+    "lastDonation": "2026-03-15T09:30:00.000Z",
+    "status": "eligible"
+  },
+  {
+    "id": "b51097ea-224c-4aa8-b817-b200daa953b6",
+    "userId": "d88ff40c-c384-4c5e-bc44-f5bf8102c077",
+    "name": "Srini",
+    "bloodGroup": "B+",
+    "lastDonation": null,
+    "status": "eligible"
+  }
+]
